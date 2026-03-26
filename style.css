@@ -1,0 +1,55 @@
+:root {
+    --bg: #ffffff;
+    --text: #212529;
+    --card-bg: #ffffff;
+    --border: #dee2e6;
+  }
+  
+  [data-theme="dark"] {
+    --bg: #121212;
+    --text: #f8f9fa;
+    --card-bg: #1e1e1e;
+    --border: #2c2c2c;
+  }
+  
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: all 0.3s ease;
+  }
+  
+  .navbar {
+    background-color: var(--card-bg);
+  }
+  
+  .upload-area {
+    border: 2px dashed var(--border);
+    background-color: var(--card-bg);
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .upload-area:hover {
+    transform: scale(1.02);
+  }
+  
+  .card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    transition: 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .loader {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
